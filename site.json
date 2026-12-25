@@ -1,0 +1,41 @@
+{
+  "name": "drive.ayvo-home.eu",
+  "files": {
+    "/": "index.html",
+    "/panel": "index.html",
+    "/panel/team": "index.html",
+    "/panel/teamdaten": "index.html",
+    "/panel/updates": "index.html",
+    "/panel/entwicklung": "index.html",
+    "/panel/bewerbungen": "index.html",
+    "/panel/giveaways": "index.html",
+    "/panel/automod": "index.html",
+    "/panel/rechte": "index.html",
+    "/panel/akten": "index.html",
+    "/panel/nachrichten": "index.html",
+    "/panel/drive": "index.html",
+    "/panel/speicher": "index.html",
+    "/panel/rechtliches": "index.html",
+    "/panel/app": "index.html",
+    "/panel/beta": "index.html",
+    "/panel/ai": "index.html",
+    "/apple-touch-icon.png": "assets/apple-touch-icon.png",
+    "/favicon.png": "assets/ayvo.png",
+    "/app.css": "app.css",
+    "/app.js": "app.js",
+    "/notify.js": "notify.js",
+    "/logo.png": "assets/mark.png",
+    "/figtree.woff2": "assets/figtree.woff2",
+    "/ayvo-standard.woff2": "assets/ayvo-standard.woff2"
+  },
+  "patterns": [
+    [
+      "^/panel/akten/\\d{1,7}$",
+      "/"
+    ],
+    [
+      "^/ticket/\\d{1,7}$",
+      "/"
+    ]
+  ]
+}
